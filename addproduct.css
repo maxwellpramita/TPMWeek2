@@ -1,0 +1,158 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    width: 100vw;
+    height: 100vh;
+    font-family: sans-serif;
+}
+
+.nav1{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 10vh;
+    gap: 70%;
+}
+
+.nav1 h1{
+    background: linear-gradient(90deg, #8FCEF5, #4986DB);
+    color: transparent;
+    -webkit-background-clip: text;
+}
+
+.nav1 span{
+    color: #616161;
+    font-size: 19px;
+    font-weight: lighter;
+}
+
+.nav1 img{
+    width: 50px;
+}
+
+.maincontent{
+    display: flex;
+    flex: 1;
+    background-color: #4986DB;
+}
+
+.nav2{
+    display:flex;
+    justify-content: space-around;
+    flex-direction: column;
+    height: 90vh;
+    align-items: center;
+    width: 18vw;
+    background-color: #7ACCFF;
+    gap: 20%;
+}
+
+.headernav{
+    display: flex;
+    flex-direction: column;
+    color: white;
+    list-style-type: none;
+    margin-right: 27px;
+    padding: 0;
+    margin: 50px;
+    text-align: left;
+}
+
+li{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 280px;
+    height: 50px;
+    transition: background-color 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+li:hover{
+    background-color: #9bd9ff;
+    text-size: 20px;
+}
+
+.footernav{
+    display: flex;
+    flex-direction: column;
+    margin-right: 27px;
+    padding: 0;
+    margin: 50px;
+    color: white;
+}
+
+.container{
+    background-color: #DBF0FD;
+    padding-left: 30px;
+    width: 82vw;
+}
+
+.main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80%;
+}
+
+.card{
+    background-color: white;
+    padding: 40px 40px;
+    border-radius: 10px;
+    width: 80%;
+}
+
+.inputmain{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+}
+
+.name{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+label{
+    width: 300px;
+    color: #4B5563;
+    font-weight: bold;
+}
+
+input{
+    width: 70%;
+    display: flex;
+    flex-direction: row;
+    height: 30px;
+    border-radius: 11px;
+    border: none;
+    background-color: #DBF0FD;
+    outline: none;
+    padding: 8px 12px;
+}
+
+.footer{
+    display: flex;
+    justify-content: end;
+    margin-top: 6%;
+}
+
+.footer button{
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    border: none;
+    background-color: #009EFF;
+    font-weight: bold;
+    transition: all 0.3s ease-in-out;
+    color: white;
+}
+
+.footer button:hover{
+    background-color: #2faefc;
+    transform: scale(1.03);
+}
